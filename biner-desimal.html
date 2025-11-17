@@ -1,11 +1,13 @@
 <!DOCTYPE html>
 <html lang="id">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Konversi Biner ke Desimal</title>
     <link rel="stylesheet" href="style.css">
 </head>
+
 <body>
     <div class="container">
         <h2>Konversi Biner ke desimal</h2>
@@ -19,9 +21,17 @@
             <p id="hasil">-</p>
         </div>
         <div class="nav"><a href="desimal-biner.html">Desimal ke Biner</a></div>
-      <p class="footer">© biner converter - by Faizal</p>
+        <p class="footer">© biner converter - by Faizal</p>
     </div>
+    <script>
+        document.addEventListener('keydown', event => {
+            if (event.key !== '1' && event.key !== '0' && event.key !== 'Backspace') {
+                event.preventDefault();
+                return false;
+            }
+        });
+    </script>
     <script src="main.js"></script>
 </body>
-</html>
 
+</html>
